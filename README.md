@@ -2,7 +2,7 @@
 
 ![20MTD_VortexExtension](https://raw.githubusercontent.com/tpnx/20MTD_VortexExtension/main/docs/banner.jpg)
 
-[GitHub releases](https://github.com/tpnx/20MTD_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
+**[Download on Nexus Mods](https://www.nexusmods.com/site/mods/2702)** · [GitHub releases](https://github.com/tpnx/20MTD_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
 
 [Vortex](https://www.nexusmods.com/about/vortex/) support for **20 Minutes Till Dawn**: Vortex finds the game, installs BepInEx and manages your mods.
 
@@ -22,7 +22,13 @@
 
 ## Installation
 
-Download `20MTD_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx/20MTD_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex, open **Games**, search for "20 Minutes Till Dawn" and click **Manage**.
+### With Vortex
+
+In Vortex, open **Extensions**, click **Find more**, search for "20 Minutes Till Dawn" and install the extension. Restart Vortex, open **Games** and click **Manage**.
+
+### Manual
+
+Download `20MTD_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx/20MTD_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex afterwards.
 
 ## How it works
 
@@ -44,7 +50,7 @@ This extension was made by tpnx with the help of AI: [Claude Code](https://claud
 
 - **AI-generated:** the JavaScript code and this README, written by Claude based on tpnx's design and requests.
 - **Done by a human:** the design, decisions and testing in Vortex and the game, all by tpnx.
-- **Images:** the banner at the top of this README was created with Claude Code: a drawn emblem and text over blurred game artwork.
+- **Images:** the banner at the top of this README and the header and title images of the mod page were created with Claude Code: a drawn emblem and text over blurred game artwork.
 - **Not included:** the extension's files contain no AI-generated images, audio, voices or models.
 
 Commits made with AI help name Claude as co-author.
