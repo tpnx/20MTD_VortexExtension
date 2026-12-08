@@ -22,7 +22,13 @@
 
 ## Installation
 
+### With Vortex
 
+In Vortex, open **Extensions**, click **Find more**, search for "20 Minutes Till Dawn" and install the extension. Restart Vortex, open **Games** and click **Manage**.
+
+### Manual
+
+Download `20MTD_VortexExtension-<version>.zip` from the [latest release](https://github.com/tpnx/20MTD_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex afterwards.
 
 ## How it works
 
