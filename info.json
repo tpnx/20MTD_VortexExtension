@@ -1,0 +1,9 @@
+{
+  "id": "20 Minutes Till Dawn Vortex Extension",
+  "name": "20 Minutes Till Dawn",
+  "author": "tpnx",
+  "version": "1.0.0",
+  "gameId": 4555,
+  "type": "game",
+  "description": "Vortex support for 20 Minutes Till Dawn (BepInEx 5). Author: https://www.nexusmods.com/profile/tpnx"
+}
