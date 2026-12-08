@@ -50,7 +50,7 @@ This extension was made by tpnx with the help of AI: [Claude Code](https://claud
 
 - **AI-generated:** the JavaScript code and this README, written by Claude based on tpnx's design and requests.
 - **Done by a human:** the design, decisions and testing in Vortex and the game, all by tpnx.
-- **Images:** the banner at the top of this README and the header and title images of the mod page were created with Claude Code: a drawn emblem and text over blurred game artwork.
+- **Images:** the banner at the top of this README and the header and title images of the mod page were created with Claude Code: a drawn emblem and text over a blurred game screenshot.
 - **Not included:** the extension's files contain no AI-generated images, audio, voices or models.
 
 Commits made with AI help name Claude as co-author.
